@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MR Medical AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">MR MedAI</div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+  <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Smart Medical Assistant</h1>
+    <p>AI-powered platform helping students & professionals understand human anatomy and medical concepts easily.</p>
+    <button onclick="openChat()">Start Consultation</button>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+  <h2>Our Services</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>🧠 Anatomy Guide</h3>
+      <p>Interactive explanations of human anatomy systems.</p>
+    </div>
+
+    <div class="card">
+      <h3>💊 Drug Info</h3>
+      <p>Understand drug interactions and effects clearly.</p>
+    </div>
+
+    <div class="card">
+      <h3>📊 AI Assistance</h3>
+      <p>Ask medical questions anytime with intelligent AI.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CHAT BUTTON -->
+<div class="chat-btn" onclick="openChat()">💬</div>
+
+<!-- CHAT BOX -->
+<div class="chat-box" id="chatBox">
+  <div class="chat-header">
+    MR AI Assistant
+    <span onclick="closeChat()">✖</span>
+  </div>
+
+  <div class="chat-body" id="chatBody"></div>
+
+  <div class="chat-input">
+    <input type="text" id="userInput" placeholder="Ask something...">
+    <button onclick="sendMessage()">➤</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
